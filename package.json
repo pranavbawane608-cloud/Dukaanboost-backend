@@ -1,0 +1,1 @@
+{"description":"DukaanBoost AI Global backend — auth, 6 AI tools (Gemini), history, plan quotas, admin","engines":{"node":">=18"},"main":"server.js","name":"dukaanboost-backend","scripts":{"start":"node server.js"},"version":"1.0.0"}
